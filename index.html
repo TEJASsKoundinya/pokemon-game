@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta tags optimized for iPhone / PWA -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Who's That Pokémon?</title>
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Background Animation -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        
+        <div class="game-container glass">
+            <header>
+                <h1>Who's That Pokémon?</h1>
+                <div class="score-board">
+                    Score: <span id="score">0</span>
+                </div>
+            </header>
+            
+            <main>
+                <div class="pokemon-display">
+                    <img id="pokemon-image" src="" alt="Mystery Pokemon" class="hidden-pokemon">
+                    <div id="loading" class="spinner"></div>
+                </div>
+                
+                <h2 id="result-message">Choose an option below!</h2>
+                
+                <div class="options-grid" id="options-container">
+                    <!-- Buttons will be injected here by JS -->
+                </div>
+            </main>
+            
+            <footer>
+                <button id="next-btn" class="btn-primary" style="display: none;">Next Pokémon</button>
+            </footer>
+        </div>
+    </div>
+    
+    <!-- Game Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
